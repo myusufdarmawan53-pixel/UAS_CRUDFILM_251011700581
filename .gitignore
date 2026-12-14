@@ -1,4 +1,5 @@
-*.log
+# File lokal yang tidak perlu di-upload
+storage/app/artikel*.log
 .DS_Store
 .env
 .env.backup

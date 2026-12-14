@@ -1,0 +1,610 @@
+/*
+ * Pustakafilm Custom Theme: Mocca, Coklat & Kuning
+ * Variasi palet hangat sinema klasik yang terintegrasi dengan Bootstrap 5.3.3 lokal.
+ */
+
+:root {
+    /* Palet Utama Pustakafilm: Mocca, Coklat, Kuning */
+    --pf-espresso: #2C1B18;
+    --pf-dark-brown: #3E2723;
+    --pf-brown: #5D4037;
+    --pf-brown-warm: #6D4C41;
+    --pf-mocca-deep: #8D6E63;
+    --pf-mocca: #A67B5B;
+    --pf-mocca-soft: #D7C0AE;
+    --pf-cream: #FAF4EC;
+    --pf-cream-dark: #F1E5D6;
+    --pf-ivory: #FFFDF9;
+    --pf-yellow-gold: #F4C430;
+    --pf-yellow-hover: #E2B11E;
+    --pf-yellow-amber: #C98A12;
+    --pf-yellow-soft: #FFF0B8;
+    --pf-yellow-pale: #FFF9E6;
+    --pf-caramel: #B86B2B;
+
+    /* Override Variabel Bootstrap 5.3 */
+    --bs-primary: #5D4037;
+    --bs-primary-rgb: 93, 64, 55;
+    --bs-secondary: #8D6E63;
+    --bs-secondary-rgb: 141, 110, 99;
+    --bs-warning: #F4C430;
+    --bs-warning-rgb: 244, 196, 48;
+    --bs-info: #A67B5B;
+    --bs-info-rgb: 166, 123, 91;
+    --bs-dark: #2C1B18;
+    --bs-dark-rgb: 44, 27, 24;
+    --bs-light: #F7EFE5;
+    --bs-light-rgb: 247, 239, 229;
+    --bs-body-bg: #FAF4EC;
+    --bs-body-color: #2C1B18;
+    --bs-link-color: #6D4C41;
+    --bs-link-hover-color: #3E2723;
+    --bs-border-color: #E5D4C3;
+}
+
+/* Latar belakang halaman utama & tipografi hangat */
+body.theme-mocca-body {
+    background:
+        radial-gradient(circle at top right, rgba(244, 196, 48, 0.12), transparent 38%),
+        radial-gradient(circle at top left, rgba(166, 123, 91, 0.10), transparent 34%),
+        var(--pf-cream);
+    color: var(--pf-espresso);
+}
+
+.text-dark {
+    color: var(--pf-espresso) !important;
+}
+
+.text-primary {
+    color: var(--pf-brown-warm) !important;
+}
+
+.text-muted,
+.text-secondary {
+    color: #6E584F !important;
+}
+
+.text-pf-yellow {
+    color: var(--pf-yellow-gold) !important;
+}
+
+.text-pf-amber {
+    color: #9F6B00 !important;
+}
+
+.text-pf-mocca {
+    color: var(--pf-mocca-deep) !important;
+}
+
+.text-pf-brown {
+    color: var(--pf-brown) !important;
+}
+
+/* Override Tombol Bootstrap ke Variasi Coklat, Mocca, Kuning */
+.btn-primary {
+    --bs-btn-bg: var(--pf-brown);
+    --bs-btn-border-color: var(--pf-brown);
+    --bs-btn-color: #FFFDF9;
+    --bs-btn-hover-bg: var(--pf-dark-brown);
+    --bs-btn-hover-border-color: var(--pf-dark-brown);
+    --bs-btn-hover-color: var(--pf-yellow-soft);
+    --bs-btn-active-bg: var(--pf-espresso);
+    --bs-btn-active-border-color: var(--pf-espresso);
+    --bs-btn-active-color: var(--pf-yellow-gold);
+}
+
+.btn-outline-primary {
+    --bs-btn-color: var(--pf-brown);
+    --bs-btn-border-color: var(--pf-mocca);
+    --bs-btn-hover-bg: var(--pf-brown);
+    --bs-btn-hover-border-color: var(--pf-brown);
+    --bs-btn-hover-color: #FFFDF9;
+    --bs-btn-active-bg: var(--pf-dark-brown);
+    --bs-btn-active-border-color: var(--pf-dark-brown);
+    --bs-btn-active-color: var(--pf-yellow-soft);
+}
+
+.btn-warning,
+.btn-theme-yellow {
+    background-color: var(--pf-yellow-gold);
+    border-color: #E0AF1F;
+    color: var(--pf-espresso);
+    font-weight: 600;
+}
+
+.btn-warning:hover,
+.btn-theme-yellow:hover {
+    background-color: var(--pf-yellow-hover);
+    border-color: #C99810;
+    color: var(--pf-espresso);
+}
+
+.btn-theme-yellow-outline {
+    background-color: var(--pf-yellow-pale);
+    border: 1px solid #DFB026;
+    color: #7D5400;
+    font-weight: 600;
+}
+
+.btn-theme-yellow-outline:hover {
+    background-color: var(--pf-yellow-gold);
+    border-color: #C99810;
+    color: var(--pf-espresso);
+}
+
+.btn-theme-mocca {
+    background-color: var(--pf-mocca);
+    border-color: var(--pf-mocca);
+    color: #FFFDF9;
+    font-weight: 600;
+}
+
+.btn-theme-mocca:hover {
+    background-color: var(--pf-mocca-deep);
+    border-color: var(--pf-mocca-deep);
+    color: #FFFDF9;
+}
+
+.btn-theme-mocca-outline {
+    background-color: transparent;
+    border: 1px solid var(--pf-mocca);
+    color: var(--pf-brown-warm);
+    font-weight: 600;
+}
+
+.btn-theme-mocca-outline:hover {
+    background-color: var(--pf-mocca);
+    border-color: var(--pf-mocca);
+    color: #FFFDF9;
+}
+
+.btn-secondary {
+    --bs-btn-bg: var(--pf-mocca-deep);
+    --bs-btn-border-color: var(--pf-mocca-deep);
+    --bs-btn-color: #FFFDF9;
+    --bs-btn-hover-bg: var(--pf-brown-warm);
+    --bs-btn-hover-border-color: var(--pf-brown-warm);
+}
+
+.btn-outline-secondary {
+    --bs-btn-color: var(--pf-brown-warm);
+    --bs-btn-border-color: var(--pf-mocca-soft);
+    --bs-btn-hover-bg: var(--pf-mocca-deep);
+    --bs-btn-hover-border-color: var(--pf-mocca-deep);
+    --bs-btn-hover-color: #FFFDF9;
+}
+
+.btn-dark {
+    --bs-btn-bg: var(--pf-espresso);
+    --bs-btn-border-color: var(--pf-espresso);
+    --bs-btn-color: var(--pf-yellow-pale);
+    --bs-btn-hover-bg: var(--pf-dark-brown);
+    --bs-btn-hover-border-color: var(--pf-dark-brown);
+    --bs-btn-hover-color: var(--pf-yellow-gold);
+}
+
+.btn-outline-dark {
+    --bs-btn-color: var(--pf-dark-brown);
+    --bs-btn-border-color: var(--pf-brown);
+    --bs-btn-hover-bg: var(--pf-dark-brown);
+    --bs-btn-hover-border-color: var(--pf-dark-brown);
+    --bs-btn-hover-color: var(--pf-yellow-soft);
+}
+
+.btn-info {
+    --bs-btn-bg: var(--pf-mocca);
+    --bs-btn-border-color: var(--pf-mocca);
+    --bs-btn-color: #FFFDF9;
+    --bs-btn-hover-bg: var(--pf-mocca-deep);
+    --bs-btn-hover-border-color: var(--pf-mocca-deep);
+    --bs-btn-hover-color: #FFFDF9;
+}
+
+.btn-danger {
+    --bs-btn-bg: #A93B2B;
+    --bs-btn-border-color: #A93B2B;
+    --bs-btn-hover-bg: #8B2D20;
+    --bs-btn-hover-border-color: #8B2D20;
+}
+
+/* Navbar Publik: Coklat Espresso -> Mocca dengan Aksen Garis Kuning */
+.navbar-mocca {
+    background: linear-gradient(90deg, var(--pf-espresso) 0%, var(--pf-brown) 58%, var(--pf-mocca-deep) 100%);
+    border-bottom: 3px solid var(--pf-yellow-gold);
+}
+
+.navbar-mocca .navbar-brand {
+    color: var(--pf-yellow-gold);
+    letter-spacing: 0.3px;
+}
+
+.navbar-mocca .navbar-brand:hover {
+    color: #FFE484;
+}
+
+.brand-mark-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, var(--pf-yellow-gold), #E6A100);
+    color: var(--pf-espresso);
+    font-size: 0.85rem;
+    font-weight: 800;
+    margin-right: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+.navbar-mocca .nav-link {
+    color: rgba(255, 249, 230, 0.85);
+    border-radius: 6px;
+    padding: 0.45rem 0.8rem;
+    transition: all 0.2s ease;
+}
+
+.navbar-mocca .nav-link:hover {
+    color: var(--pf-yellow-gold);
+    background-color: rgba(244, 196, 48, 0.10);
+}
+
+.navbar-mocca .nav-link.active {
+    color: var(--pf-yellow-gold) !important;
+    background-color: rgba(244, 196, 48, 0.16);
+}
+
+/* Footer Publik */
+.footer-mocca {
+    background: linear-gradient(135deg, var(--pf-espresso) 0%, var(--pf-dark-brown) 65%, var(--pf-brown) 100%);
+    border-top: 3px solid var(--pf-yellow-gold);
+    color: #E9DACB;
+}
+
+.footer-mocca .footer-brand {
+    color: var(--pf-yellow-gold);
+}
+
+/* Hero Banner Beranda (dengan sentuhan latar Loby Bioskop) */
+.hero-mocca-card {
+    background:
+        radial-gradient(circle at 88% 18%, rgba(244, 196, 48, 0.22), transparent 36%),
+        radial-gradient(circle at 12% 90%, rgba(166, 123, 91, 0.24), transparent 40%),
+        linear-gradient(135deg, rgba(44, 27, 24, 0.90) 0%, rgba(62, 39, 35, 0.86) 45%, rgba(109, 76, 65, 0.84) 82%, rgba(141, 110, 99, 0.82) 100%),
+        url('../images/loby%20bisokop.png') center center / cover no-repeat;
+    border-radius: 16px;
+    border: 1px solid rgba(244, 196, 48, 0.32);
+}
+
+/* Latar Halaman Login menggunakan Foto Loby Bioskop */
+body.login-lobby-page {
+    background:
+        linear-gradient(135deg, rgba(44, 27, 24, 0.62) 0%, rgba(93, 64, 55, 0.45) 50%, rgba(44, 27, 24, 0.68) 100%),
+        url('../images/loby%20bisokop.png') center center / cover no-repeat fixed;
+}
+
+.hero-poster-frame {
+    border: 3px solid rgba(244, 196, 48, 0.55);
+    border-radius: 12px;
+    box-shadow: 0 12px 28px rgba(20, 10, 8, 0.45);
+}
+
+.hero-switch-btn.active-hero {
+    background-color: var(--pf-yellow-gold);
+    border-color: var(--pf-yellow-gold);
+    color: var(--pf-espresso);
+    font-weight: 700;
+}
+
+.hero-switch-btn.inactive-hero {
+    background-color: rgba(255, 249, 230, 0.08);
+    border-color: rgba(255, 240, 184, 0.45);
+    color: #FFF6D6;
+}
+
+.hero-switch-btn.inactive-hero:hover {
+    background-color: rgba(244, 196, 48, 0.22);
+    border-color: var(--pf-yellow-gold);
+    color: #FFFFFF;
+}
+
+/* Kartu Konten & Efek Hover Film / Artikel */
+.card {
+    background-color: var(--pf-ivory);
+    border: 1px solid rgba(141, 110, 99, 0.16);
+    border-radius: 12px;
+}
+
+.film-card-mocca,
+.article-card-mocca {
+    border: 1px solid rgba(166, 123, 91, 0.22) !important;
+    border-top: 3px solid var(--pf-mocca) !important;
+    transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    overflow: hidden;
+}
+
+.film-card-mocca:hover,
+.article-card-mocca:hover {
+    transform: translateY(-4px);
+    border-top-color: var(--pf-yellow-gold) !important;
+    box-shadow: 0 12px 24px rgba(62, 39, 35, 0.12) !important;
+}
+
+.article-card-mocca {
+    border-top-color: var(--pf-yellow-gold) !important;
+}
+
+.article-card-mocca:hover {
+    border-top-color: var(--pf-brown) !important;
+}
+
+/* Variasi Header Section di Halaman Home */
+.section-heading-bar {
+    padding-left: 14px;
+    border-left: 5px solid var(--pf-brown);
+}
+
+.section-heading-bar.accent-yellow {
+    border-left-color: var(--pf-yellow-gold);
+}
+
+.section-heading-bar.accent-mocca {
+    border-left-color: var(--pf-mocca);
+}
+
+.section-heading-bar.accent-brown {
+    border-left-color: var(--pf-dark-brown);
+}
+
+/* Variasi Badge Status Film, Genre, dan Kategori Artikel */
+.badge-status-hits {
+    background-color: var(--pf-yellow-gold) !important;
+    color: var(--pf-espresso) !important;
+    font-weight: 700;
+}
+
+.badge-status-unggulan {
+    background-color: var(--pf-caramel) !important;
+    color: #FFFDF9 !important;
+    font-weight: 600;
+}
+
+.badge-status-tayang {
+    background-color: var(--pf-mocca-deep) !important;
+    color: #FFFDF9 !important;
+    font-weight: 600;
+}
+
+.badge-status-segera {
+    background-color: var(--pf-espresso) !important;
+    color: var(--pf-yellow-gold) !important;
+    border: 1px solid rgba(244, 196, 48, 0.45);
+    font-weight: 600;
+}
+
+.badge-genre-mocca {
+    background-color: #EFE2D4 !important;
+    color: var(--pf-dark-brown) !important;
+    border: 1px solid #DFC9B4;
+    font-weight: 600;
+}
+
+.badge-article-yellow {
+    background-color: var(--pf-yellow-soft) !important;
+    color: var(--pf-dark-brown) !important;
+    border: 1px solid #E7C860;
+    font-weight: 600;
+}
+
+.badge-id-espresso {
+    background-color: rgba(44, 27, 24, 0.88) !important;
+    color: var(--pf-yellow-soft) !important;
+    border: 1px solid rgba(244, 196, 48, 0.35);
+}
+
+/* About Us & Drawer Koleksi Ekstra */
+.about-mocca-box {
+    background: linear-gradient(135deg, #FFFDF9 0%, #F5EAE0 100%) !important;
+    border-left: 5px solid var(--pf-yellow-gold) !important;
+    border-right: 1px solid rgba(166, 123, 91, 0.25) !important;
+}
+
+.drawer-mocca-box {
+    background: linear-gradient(180deg, #F7EDE2 0%, #FFFDF9 100%) !important;
+    border: 1px solid var(--pf-mocca-soft) !important;
+    border-top: 4px solid var(--pf-brown) !important;
+}
+
+/* Stat Tile di Halaman About */
+.about-stat-yellow {
+    background-color: var(--pf-yellow-pale) !important;
+    border: 1px solid #ECD075;
+}
+
+.about-stat-mocca {
+    background-color: #F2E4D5 !important;
+    border: 1px solid #D9BEA6;
+}
+
+.about-stat-brown {
+    background: linear-gradient(135deg, var(--pf-dark-brown), var(--pf-brown)) !important;
+    color: #FFFDF9 !important;
+}
+
+/* Halaman Profil Mahasiswa */
+.profile-banner-mocca {
+    background: linear-gradient(135deg, var(--pf-espresso) 0%, var(--pf-brown) 65%, var(--pf-mocca) 100%) !important;
+    color: #FFFDF9;
+    border-bottom: 3px solid var(--pf-yellow-gold);
+}
+
+.profile-avatar-yellow {
+    width: 96px;
+    height: 96px;
+    background: linear-gradient(135deg, var(--pf-yellow-gold), #E6A100);
+    color: var(--pf-espresso);
+    border: 3px solid #FFF8DC;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+/* Halaman Login */
+.login-card-mocca {
+    background-color: rgba(255, 253, 249, 0.94);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-radius: 16px;
+    border: 1px solid rgba(244, 196, 48, 0.45);
+    border-top: 5px solid var(--pf-yellow-gold);
+    box-shadow: 0 18px 42px rgba(20, 10, 6, 0.48) !important;
+}
+
+.demo-box-mocca {
+    background-color: #F6ECE0;
+    border: 1px dashed var(--pf-mocca);
+    border-radius: 8px;
+    padding: 0.75rem;
+}
+
+/* Input & Form Focus */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--pf-mocca);
+    box-shadow: 0 0 0 0.22rem rgba(244, 196, 48, 0.28);
+}
+
+code {
+    color: #7A3E1D;
+    background-color: #F6ECE0;
+    padding: 0.12rem 0.35rem;
+    border-radius: 4px;
+}
+
+/* ========================================================
+   DASHBOARD ADMIN & USER (SIDEBAR, STAT CARDS, DATATABLES)
+   ======================================================== */
+body.theme-mocca-dashboard {
+    background:
+        radial-gradient(circle at top right, rgba(244, 196, 48, 0.10), transparent 36%),
+        var(--pf-cream);
+    color: var(--pf-espresso);
+}
+
+.admin-sidebar.sidebar-mocca {
+    background: linear-gradient(180deg, var(--pf-espresso) 0%, var(--pf-dark-brown) 60%, #4E342E 100%);
+    border-right: 3px solid var(--pf-yellow-gold);
+}
+
+.admin-sidebar.sidebar-mocca .sidebar-title {
+    color: var(--pf-yellow-gold) !important;
+    border-bottom: 1px solid rgba(215, 192, 174, 0.25) !important;
+}
+
+.admin-sidebar.sidebar-mocca .nav-link {
+    color: #F3E7DA;
+    margin: 2px 10px;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+.admin-sidebar.sidebar-mocca .nav-link:hover {
+    background-color: rgba(244, 196, 48, 0.16);
+    color: var(--pf-yellow-gold);
+}
+
+.admin-sidebar.sidebar-mocca .nav-link.active {
+    background: linear-gradient(90deg, var(--pf-yellow-gold) 0%, #E7B422 100%);
+    color: var(--pf-espresso) !important;
+    font-weight: 700;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.22);
+}
+
+.admin-sidebar.sidebar-mocca .nav-link-website {
+    color: var(--pf-yellow-soft) !important;
+}
+
+.admin-sidebar.sidebar-mocca .nav-link-website:hover {
+    color: var(--pf-yellow-gold) !important;
+}
+
+.dashboard-topbar-mocca {
+    background: linear-gradient(90deg, #FFFDF9 0%, #F7EFE5 100%) !important;
+    border-left: 5px solid var(--pf-yellow-gold) !important;
+    border-bottom: 1px solid var(--pf-mocca-soft) !important;
+}
+
+/* 4 Variasi Kartu Statistik Dashboard */
+.stat-card-espresso {
+    background: linear-gradient(135deg, var(--pf-espresso) 0%, var(--pf-brown) 100%) !important;
+    color: #FFFDF9 !important;
+    border-bottom: 4px solid var(--pf-yellow-gold) !important;
+}
+
+.stat-card-espresso .stat-value {
+    color: var(--pf-yellow-gold);
+}
+
+.stat-card-mocca {
+    background: linear-gradient(135deg, var(--pf-mocca-deep) 0%, var(--pf-mocca) 100%) !important;
+    color: #FFFDF9 !important;
+    border-bottom: 4px solid var(--pf-dark-brown) !important;
+}
+
+.stat-card-yellow {
+    background: linear-gradient(135deg, #F7D154 0%, var(--pf-yellow-gold) 100%) !important;
+    color: var(--pf-espresso) !important;
+    border-bottom: 4px solid var(--pf-brown) !important;
+}
+
+.stat-card-caramel {
+    background: linear-gradient(135deg, var(--pf-brown-warm) 0%, var(--pf-caramel) 100%) !important;
+    color: #FFFDF9 !important;
+    border-bottom: 4px solid var(--pf-yellow-soft) !important;
+}
+
+/* Tile Menu Pengelolaan di Dashboard */
+.menu-tile-mocca {
+    background-color: #FAF2E8 !important;
+    border: 1px solid #E2CEBA !important;
+    border-top: 4px solid var(--pf-brown) !important;
+}
+
+.menu-tile-mocca.tile-mocca {
+    border-top-color: var(--pf-mocca) !important;
+}
+
+.menu-tile-mocca.tile-yellow {
+    border-top-color: var(--pf-yellow-gold) !important;
+}
+
+/* Tabel & DataTables Tema Coklat-Mocca-Kuning */
+.table > thead > tr > th,
+table.dataTable thead th {
+    background-color: var(--pf-dark-brown) !important;
+    color: var(--pf-yellow-pale) !important;
+    border-color: var(--pf-brown) !important;
+}
+
+.table-bordered > :not(caption) > * > * {
+    border-color: #E6D7C8;
+}
+
+.table tbody tr:hover {
+    background-color: #FAF2E8;
+}
+
+.page-item.active .page-link,
+.dataTables_wrapper .dataTables_paginate .paginate_button.current,
+.dataTables_wrapper .dataTables_paginate .paginate_button.current:hover {
+    background: var(--pf-brown) !important;
+    border-color: var(--pf-brown) !important;
+    color: var(--pf-yellow-soft) !important;
+}
+
+.page-link {
+    color: var(--pf-brown);
+}
+
+.page-link:hover {
+    color: var(--pf-espresso);
+    background-color: var(--pf-yellow-pale);
+}
